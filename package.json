@@ -1,0 +1,12 @@
+{
+  "name": "contract-risk-api",
+  "version": "1.0.0",
+  "description": "Contract risk clause scanner API - flags auto-renewal traps, unlimited liability, unilateral termination, and other risky clauses in contract text.",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1"
+  }
+}
